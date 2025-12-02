@@ -99,8 +99,8 @@ const Icons = {
 };
 
 const FeatureShowcaseGridSection = () => {
-  // State for hydration-safe random opacity values
-  const [dotOpacities, setDotOpacities] = useState([]);
+  // Fix: Explicitly type the state as a number array
+  const [dotOpacities, setDotOpacities] = useState<number[]>([]);
 
   // Generate random values only on the client side
   useEffect(() => {
